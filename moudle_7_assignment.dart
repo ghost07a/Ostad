@@ -44,7 +44,7 @@ class Elephent extends Animal {
 
   set trunkLength(double size) {
     if (size < 0) {
-      print("Gadha, Naak chara ki Hati hoy!");
+      print("Gadha, Naak chara ki Hatti hoy!");
       _trunkLength = 0;
     } else {
       _trunkLength = size;
@@ -111,7 +111,7 @@ void main() {
 
   print("Another Animal for testing setter...");
   print("Name: ${lion.getName()}");
-  print("before setter Mane Size: ${lion.maneSize}");
+  print("before setter, Mane Size: ${lion.maneSize}");
   //setter
   lion.maneSize = -23;
   print("Lion Mane Size: ${lion.maneSize} inch");
